@@ -1,0 +1,1 @@
+DB_PATH = "chatbot_memory.db"  # path to the SQLite database
